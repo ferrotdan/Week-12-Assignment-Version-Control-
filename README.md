@@ -59,5 +59,4 @@ git checkout -b assignment-work
     - Screenshots folder (zip file with all referenced images)
 
 _Refer to the assignment prompts for tips and grading rubric._
-THIS LINE BREAKS THE PROJECT ON PURPOSE
-
+Bug fix: corrected typo in documentation
